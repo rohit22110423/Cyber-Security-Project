@@ -43,30 +43,6 @@ Cyber Security/
 
 ---
 
-## ⚙️ How to Run the Project
-
-### 1️⃣ Clone the repository
-
-git clone https://github.com/your-username/Cyber-Security-Project.git
-
-### 2️⃣ Go to project folder
-
-cd Cyber-Security-Project
-
-### 3️⃣ Install dependencies
-
-pip install flask scikit-learn pandas
-
-### 4️⃣ Run the app
-
-python app.py
-
-### 5️⃣ Open in browser
-
-http://127.0.0.1:5000/
-
----
-
 ## 📊 How It Works
 
 1. User enters SQL query
