@@ -1,0 +1,1251 @@
+Query,Label
+SELECT * FROM users WHERE id = 5 OR 1=1,1
+SELECT * FROM users WHERE username = 'admin' --,1
+SELECT COUNT(*) FROM orders WHERE status = 'shipped',0
+"SELECT * FROM accounts WHERE user='admin' AND password='' UNION SELECT credit_card_number, cvv FROM payments;",1
+"WITH dept_count AS (SELECT department, COUNT(*) AS emp_count FROM employees GROUP BY department) SELECT * FROM dept_count WHERE emp_count > 10",0
+"INSERT INTO orders (customer_id, order_date) VALUES (123, '2023-01-01')",0
+SELECT * FROM users WHERE id = 5 OR 1=1,1
+"SELECT name, email FROM accounts WHERE id = 10",0
+UPDATE users SET password = 'newpass' WHERE id = 42,0
+SELECT * FROM customers WHERE email LIKE '%@gmail.com',0
+"SELECT * FROM accounts WHERE user='admin' AND password='' UNION SELECT credit_card_number, cvv FROM payments;",1
+' OR '1'='1' -- ,1
+' OR '1'='1'/*,1
+"SELECT name, email FROM accounts WHERE id = 10",0
+' OR 'x'='x'#,1
+"' UNION SELECT username, password FROM users --",1
+"SELECT * FROM accounts WHERE user='admin' AND password='' UNION SELECT credit_card_number, cvv FROM payments;",1
+"SELECT * FROM accounts WHERE user='admin' AND password='' UNION SELECT credit_card_number, cvv FROM payments;",1
+' OR '1'='1' -- ,1
+SELECT * FROM users WHERE username = 'admin' AND password = '' OR EXISTS(SELECT * FROM users);,1
+SELECT username FROM users WHERE active = 1 ORDER BY created_at DESC LIMIT 10,0
+' OR 'x'='x'#,1
+' OR '1'='1' -- ,1
+SELECT * FROM accounts WHERE user='admin' AND password='' OR '1'='1';,1
+SELECT * FROM users WHERE id = 5,0
+' OR '1'='1'/*,1
+UPDATE users SET password = 'newpass' WHERE id = 42,0
+SELECT * FROM accounts WHERE user='admin' AND password='' OR '1'='1';,1
+' OR 1=1; DROP TABLE users; --,1
+' OR EXISTS(SELECT * FROM users WHERE username = 'admin') --,1
+' OR '1'='1'/*,1
+DROP TABLE users;,1
+SELECT * FROM users WHERE id = 5 OR 1=1,1
+SELECT * FROM users WHERE id = 5,0
+"' UNION SELECT username, password FROM users --",1
+SELECT * FROM users WHERE username = 'admin' --,1
+SELECT COUNT(*) FROM orders WHERE status = 'shipped',0
+' OR 'x'='x'#,1
+SELECT COUNT(*) FROM orders WHERE status = 'shipped',0
+' OR '1'='1'/*,1
+SELECT username FROM users WHERE active = 1 ORDER BY created_at DESC LIMIT 10,0
+"' OR 1=1 UNION SELECT null, username, password FROM users --",1
+' OR EXISTS(SELECT * FROM users WHERE username = 'admin') --,1
+' OR 'x'='x'#,1
+"WITH dept_count AS (SELECT department, COUNT(*) AS emp_count FROM employees GROUP BY department) SELECT * FROM dept_count WHERE emp_count > 10",0
+"SELECT id, name FROM products WHERE price < 100",0
+SELECT * FROM users WHERE username = 'admin' --,1
+SELECT * FROM users WHERE username = 'admin' AND password = '' OR EXISTS(SELECT * FROM users);,1
+admin' -- ,1
+' OR '1'='1' -- ,1
+' OR 1=1; DROP TABLE users; --,1
+' OR 1=1; DROP TABLE users; --,1
+"' UNION SELECT username, password FROM users --",1
+SELECT username FROM users WHERE active = 1 ORDER BY created_at DESC LIMIT 10,0
+"SELECT * FROM accounts WHERE user='admin' AND password='' UNION SELECT credit_card_number, cvv FROM payments;",1
+"SELECT u.name, r.role FROM users u INNER JOIN roles r ON u.role_id = r.id WHERE u.status = 'active'",0
+SELECT * FROM users WHERE id = 5 OR 1=1,1
+UPDATE users SET password = 'newpass' WHERE id = 42,0
+"' OR 1=1 UNION SELECT null, username, password FROM users --",1
+UPDATE users SET password = 'newpass' WHERE id = 42,0
+SELECT * FROM users WHERE username = 'admin' --,1
+SELECT * FROM customers WHERE email LIKE '%@gmail.com',0
+UPDATE users SET password = 'newpass' WHERE id = 42,0
+SELECT * FROM customers WHERE email LIKE '%@gmail.com',0
+SELECT * FROM users WHERE id = 5 OR 1=1,1
+SELECT * FROM users WHERE username = 'admin' --,1
+SELECT * FROM users WHERE id = 5 OR 1=1,1
+SELECT COUNT(*) FROM orders WHERE status = 'shipped',0
+' OR '1'='1'/*,1
+"SELECT u.name, r.role FROM users u INNER JOIN roles r ON u.role_id = r.id WHERE u.status = 'active'",0
+' OR '1'='1'/*,1
+"' UNION SELECT username, password FROM users --",1
+SELECT * FROM users WHERE username = 'admin' --,1
+' OR 1=1; DROP TABLE users; --,1
+SELECT * FROM customers WHERE email LIKE '%@gmail.com',0
+admin' -- ,1
+"SELECT id, name FROM products WHERE price < 100",0
+SELECT * FROM users WHERE username = 'admin' --,1
+' OR 'x'='x'#,1
+SELECT COUNT(*) FROM orders WHERE status = 'shipped',0
+SELECT * FROM users WHERE username = 'admin' --,1
+SELECT * FROM customers WHERE email LIKE '%@gmail.com',0
+SELECT COUNT(*) FROM orders WHERE status = 'shipped',0
+' OR '1'='1' -- ,1
+SELECT username FROM users WHERE active = 1 ORDER BY created_at DESC LIMIT 10,0
+' OR 'x'='x'#,1
+"SELECT name, email FROM accounts WHERE id = 10",0
+SELECT * FROM users WHERE id = 5 OR 1=1,1
+SELECT * FROM users WHERE id = 5 OR 1=1,1
+SELECT * FROM users WHERE username = 'admin' AND password = '' OR EXISTS(SELECT * FROM users);,1
+UPDATE users SET password = 'newpass' WHERE id = 42,0
+"SELECT u.name, r.role FROM users u INNER JOIN roles r ON u.role_id = r.id WHERE u.status = 'active'",0
+SELECT * FROM users WHERE id = 5,0
+' OR '1'='1' -- ,1
+DROP TABLE users;,1
+"SELECT name, email FROM accounts WHERE id = 10",0
+UPDATE users SET password = 'newpass' WHERE id = 42,0
+SELECT COUNT(*) FROM orders WHERE status = 'shipped',0
+"SELECT name, email FROM accounts WHERE id = 10",0
+"WITH dept_count AS (SELECT department, COUNT(*) AS emp_count FROM employees GROUP BY department) SELECT * FROM dept_count WHERE emp_count > 10",0
+' OR 'x'='x'#,1
+"SELECT * FROM accounts WHERE user='admin' AND password='' UNION SELECT credit_card_number, cvv FROM payments;",1
+SELECT * FROM users WHERE id = 5,0
+SELECT * FROM users WHERE username = 'admin' AND password = '' OR EXISTS(SELECT * FROM users);,1
+SELECT * FROM users WHERE username = 'admin' --,1
+UPDATE users SET password = 'newpass' WHERE id = 42,0
+"' UNION SELECT username, password FROM users --",1
+' OR '1'='1'/*,1
+"SELECT * FROM accounts WHERE user='admin' AND password='' UNION SELECT credit_card_number, cvv FROM payments;",1
+' OR 'x'='x'#,1
+' OR '1'='1' -- ,1
+' OR EXISTS(SELECT * FROM users WHERE username = 'admin') --,1
+"SELECT id, name FROM products WHERE price < 100",0
+SELECT * FROM users WHERE username = 'admin' --,1
+"SELECT name, email FROM accounts WHERE id = 10",0
+' OR 1=1; DROP TABLE users; --,1
+admin' -- ,1
+"SELECT name, email FROM accounts WHERE id = 10",0
+SELECT * FROM users WHERE id = 5,0
+SELECT * FROM users WHERE id = 5,0
+UPDATE users SET password = 'newpass' WHERE id = 42,0
+SELECT * FROM accounts WHERE user='admin' AND password='' OR '1'='1';,1
+SELECT * FROM users WHERE username = 'admin' AND password = '' OR EXISTS(SELECT * FROM users);,1
+"SELECT id, name FROM products WHERE price < 100",0
+"WITH dept_count AS (SELECT department, COUNT(*) AS emp_count FROM employees GROUP BY department) SELECT * FROM dept_count WHERE emp_count > 10",0
+SELECT * FROM customers WHERE email LIKE '%@gmail.com',0
+SELECT * FROM accounts WHERE user='admin' AND password='' OR '1'='1';,1
+' OR '1'='1' -- ,1
+SELECT * FROM users WHERE id = 5 OR 1=1,1
+"SELECT * FROM accounts WHERE user='admin' AND password='' UNION SELECT credit_card_number, cvv FROM payments;",1
+SELECT * FROM users WHERE id = 5,0
+admin' -- ,1
+SELECT * FROM accounts WHERE user='admin' AND password='' OR '1'='1';,1
+' OR 1=1; DROP TABLE users; --,1
+' OR EXISTS(SELECT * FROM users WHERE username = 'admin') --,1
+SELECT * FROM users WHERE id = 5 OR 1=1,1
+' OR '1'='1' -- ,1
+"' UNION SELECT username, password FROM users --",1
+"WITH dept_count AS (SELECT department, COUNT(*) AS emp_count FROM employees GROUP BY department) SELECT * FROM dept_count WHERE emp_count > 10",0
+SELECT * FROM users WHERE username = '' OR 1=1 --,1
+admin' -- ,1
+"INSERT INTO orders (customer_id, order_date) VALUES (123, '2023-01-01')",0
+SELECT COUNT(*) FROM orders WHERE status = 'shipped',0
+' OR 1=1; DROP TABLE users; --,1
+' OR EXISTS(SELECT * FROM users WHERE username = 'admin') --,1
+"SELECT u.name, r.role FROM users u INNER JOIN roles r ON u.role_id = r.id WHERE u.status = 'active'",0
+SELECT username FROM users WHERE active = 1 ORDER BY created_at DESC LIMIT 10,0
+SELECT * FROM customers WHERE email LIKE '%@gmail.com',0
+SELECT username FROM users WHERE active = 1 ORDER BY created_at DESC LIMIT 10,0
+admin' -- ,1
+"SELECT * FROM accounts WHERE user='admin' AND password='' UNION SELECT credit_card_number, cvv FROM payments;",1
+SELECT username FROM users WHERE active = 1 ORDER BY created_at DESC LIMIT 10,0
+"INSERT INTO orders (customer_id, order_date) VALUES (123, '2023-01-01')",0
+"SELECT * FROM accounts WHERE user='admin' AND password='' UNION SELECT credit_card_number, cvv FROM payments;",1
+UPDATE users SET password = 'newpass' WHERE id = 42,0
+DROP TABLE users;,1
+' OR 'x'='x'#,1
+SELECT * FROM users WHERE id = 5 OR 1=1,1
+DROP TABLE users;,1
+admin' -- ,1
+UPDATE users SET password = 'newpass' WHERE id = 42,0
+admin' -- ,1
+"SELECT name, email FROM accounts WHERE id = 10",0
+SELECT * FROM accounts WHERE user='admin' AND password='' OR '1'='1';,1
+SELECT * FROM users WHERE username = 'admin' --,1
+' OR '1'='1'/*,1
+SELECT * FROM users WHERE id = 5 OR 1=1,1
+SELECT * FROM customers WHERE email LIKE '%@gmail.com',0
+SELECT * FROM accounts WHERE user='admin' AND password='' OR '1'='1';,1
+"WITH dept_count AS (SELECT department, COUNT(*) AS emp_count FROM employees GROUP BY department) SELECT * FROM dept_count WHERE emp_count > 10",0
+"SELECT u.name, r.role FROM users u INNER JOIN roles r ON u.role_id = r.id WHERE u.status = 'active'",0
+"SELECT u.name, r.role FROM users u INNER JOIN roles r ON u.role_id = r.id WHERE u.status = 'active'",0
+"INSERT INTO orders (customer_id, order_date) VALUES (123, '2023-01-01')",0
+SELECT * FROM users WHERE id = 5,0
+SELECT * FROM customers WHERE email LIKE '%@gmail.com',0
+"' UNION SELECT username, password FROM users --",1
+"INSERT INTO orders (customer_id, order_date) VALUES (123, '2023-01-01')",0
+"' UNION SELECT username, password FROM users --",1
+' OR '1'='1'/*,1
+SELECT username FROM users WHERE active = 1 ORDER BY created_at DESC LIMIT 10,0
+"WITH dept_count AS (SELECT department, COUNT(*) AS emp_count FROM employees GROUP BY department) SELECT * FROM dept_count WHERE emp_count > 10",0
+"INSERT INTO orders (customer_id, order_date) VALUES (123, '2023-01-01')",0
+"WITH dept_count AS (SELECT department, COUNT(*) AS emp_count FROM employees GROUP BY department) SELECT * FROM dept_count WHERE emp_count > 10",0
+' OR 'x'='x'#,1
+SELECT * FROM users WHERE id = 5,0
+"WITH dept_count AS (SELECT department, COUNT(*) AS emp_count FROM employees GROUP BY department) SELECT * FROM dept_count WHERE emp_count > 10",0
+' OR '1'='1'/*,1
+' OR '1'='1' -- ,1
+"SELECT id, name FROM products WHERE price < 100",0
+"SELECT id, name FROM products WHERE price < 100",0
+"SELECT name, email FROM accounts WHERE id = 10",0
+"SELECT id, name FROM products WHERE price < 100",0
+SELECT * FROM users WHERE username = '' OR 1=1 --,1
+' OR 1=1; DROP TABLE users; --,1
+SELECT * FROM users WHERE username = 'admin' --,1
+SELECT * FROM users WHERE id = 5,0
+SELECT * FROM users WHERE id = 5 OR 1=1,1
+"WITH dept_count AS (SELECT department, COUNT(*) AS emp_count FROM employees GROUP BY department) SELECT * FROM dept_count WHERE emp_count > 10",0
+"SELECT name, email FROM accounts WHERE id = 10",0
+SELECT * FROM customers WHERE email LIKE '%@gmail.com',0
+SELECT * FROM users WHERE username = '' OR 1=1 --,1
+SELECT * FROM users WHERE username = '' OR 1=1 --,1
+"SELECT id, name FROM products WHERE price < 100",0
+"SELECT id, name FROM products WHERE price < 100",0
+"' UNION SELECT username, password FROM users --",1
+' OR EXISTS(SELECT * FROM users WHERE username = 'admin') --,1
+"SELECT id, name FROM products WHERE price < 100",0
+admin' -- ,1
+' OR '1'='1' -- ,1
+SELECT * FROM customers WHERE email LIKE '%@gmail.com',0
+SELECT * FROM users WHERE id = 5,0
+"' UNION SELECT username, password FROM users --",1
+"SELECT id, name FROM products WHERE price < 100",0
+SELECT COUNT(*) FROM orders WHERE status = 'shipped',0
+"' OR 1=1 UNION SELECT null, username, password FROM users --",1
+' OR '1'='1'/*,1
+SELECT * FROM users WHERE username = 'admin' --,1
+"WITH dept_count AS (SELECT department, COUNT(*) AS emp_count FROM employees GROUP BY department) SELECT * FROM dept_count WHERE emp_count > 10",0
+"SELECT id, name FROM products WHERE price < 100",0
+' OR 'x'='x'#,1
+' OR EXISTS(SELECT * FROM users WHERE username = 'admin') --,1
+"' UNION SELECT username, password FROM users --",1
+SELECT * FROM customers WHERE email LIKE '%@gmail.com',0
+' OR EXISTS(SELECT * FROM users WHERE username = 'admin') --,1
+"SELECT u.name, r.role FROM users u INNER JOIN roles r ON u.role_id = r.id WHERE u.status = 'active'",0
+SELECT COUNT(*) FROM orders WHERE status = 'shipped',0
+"SELECT u.name, r.role FROM users u INNER JOIN roles r ON u.role_id = r.id WHERE u.status = 'active'",0
+UPDATE users SET password = 'newpass' WHERE id = 42,0
+UPDATE users SET password = 'newpass' WHERE id = 42,0
+DROP TABLE users;,1
+SELECT * FROM users WHERE id = 5,0
+"SELECT name, email FROM accounts WHERE id = 10",0
+' OR 1=1; DROP TABLE users; --,1
+"SELECT u.name, r.role FROM users u INNER JOIN roles r ON u.role_id = r.id WHERE u.status = 'active'",0
+"' OR 1=1 UNION SELECT null, username, password FROM users --",1
+SELECT * FROM users WHERE id = 5 OR 1=1,1
+admin' -- ,1
+"SELECT id, name FROM products WHERE price < 100",0
+SELECT username FROM users WHERE active = 1 ORDER BY created_at DESC LIMIT 10,0
+SELECT COUNT(*) FROM orders WHERE status = 'shipped',0
+SELECT * FROM users WHERE username = 'admin' AND password = '' OR EXISTS(SELECT * FROM users);,1
+"' OR 1=1 UNION SELECT null, username, password FROM users --",1
+' OR '1'='1'/*,1
+"SELECT u.name, r.role FROM users u INNER JOIN roles r ON u.role_id = r.id WHERE u.status = 'active'",0
+"SELECT id, name FROM products WHERE price < 100",0
+"INSERT INTO orders (customer_id, order_date) VALUES (123, '2023-01-01')",0
+' OR '1'='1'/*,1
+' OR 'x'='x'#,1
+"SELECT name, email FROM accounts WHERE id = 10",0
+SELECT * FROM users WHERE id = 5,0
+"' UNION SELECT username, password FROM users --",1
+admin' -- ,1
+"INSERT INTO orders (customer_id, order_date) VALUES (123, '2023-01-01')",0
+' OR 1=1; DROP TABLE users; --,1
+' OR EXISTS(SELECT * FROM users WHERE username = 'admin') --,1
+' OR 1=1; DROP TABLE users; --,1
+SELECT * FROM accounts WHERE user='admin' AND password='' OR '1'='1';,1
+"' OR 1=1 UNION SELECT null, username, password FROM users --",1
+DROP TABLE users;,1
+SELECT * FROM accounts WHERE user='admin' AND password='' OR '1'='1';,1
+SELECT * FROM users WHERE username = 'admin' --,1
+SELECT * FROM customers WHERE email LIKE '%@gmail.com',0
+' OR 1=1; DROP TABLE users; --,1
+"' OR 1=1 UNION SELECT null, username, password FROM users --",1
+SELECT * FROM users WHERE username = 'admin' --,1
+SELECT * FROM customers WHERE email LIKE '%@gmail.com',0
+' OR EXISTS(SELECT * FROM users WHERE username = 'admin') --,1
+SELECT * FROM customers WHERE email LIKE '%@gmail.com',0
+SELECT * FROM accounts WHERE user='admin' AND password='' OR '1'='1';,1
+SELECT * FROM customers WHERE email LIKE '%@gmail.com',0
+"' OR 1=1 UNION SELECT null, username, password FROM users --",1
+' OR '1'='1' -- ,1
+SELECT * FROM users WHERE id = 5 OR 1=1,1
+SELECT * FROM users WHERE username = '' OR 1=1 --,1
+' OR 'x'='x'#,1
+"INSERT INTO orders (customer_id, order_date) VALUES (123, '2023-01-01')",0
+"SELECT u.name, r.role FROM users u INNER JOIN roles r ON u.role_id = r.id WHERE u.status = 'active'",0
+SELECT username FROM users WHERE active = 1 ORDER BY created_at DESC LIMIT 10,0
+"SELECT u.name, r.role FROM users u INNER JOIN roles r ON u.role_id = r.id WHERE u.status = 'active'",0
+SELECT * FROM users WHERE id = 5 OR 1=1,1
+DROP TABLE users;,1
+' OR 1=1; DROP TABLE users; --,1
+"' OR 1=1 UNION SELECT null, username, password FROM users --",1
+UPDATE users SET password = 'newpass' WHERE id = 42,0
+SELECT * FROM accounts WHERE user='admin' AND password='' OR '1'='1';,1
+SELECT * FROM users WHERE username = '' OR 1=1 --,1
+UPDATE users SET password = 'newpass' WHERE id = 42,0
+SELECT * FROM users WHERE id = 5 OR 1=1,1
+"SELECT name, email FROM accounts WHERE id = 10",0
+' OR 'x'='x'#,1
+UPDATE users SET password = 'newpass' WHERE id = 42,0
+SELECT username FROM users WHERE active = 1 ORDER BY created_at DESC LIMIT 10,0
+' OR 'x'='x'#,1
+"' OR 1=1 UNION SELECT null, username, password FROM users --",1
+"' OR 1=1 UNION SELECT null, username, password FROM users --",1
+"' OR 1=1 UNION SELECT null, username, password FROM users --",1
+SELECT * FROM users WHERE id = 5,0
+DROP TABLE users;,1
+"' OR 1=1 UNION SELECT null, username, password FROM users --",1
+admin' -- ,1
+"' OR 1=1 UNION SELECT null, username, password FROM users --",1
+SELECT * FROM customers WHERE email LIKE '%@gmail.com',0
+"INSERT INTO orders (customer_id, order_date) VALUES (123, '2023-01-01')",0
+"SELECT * FROM accounts WHERE user='admin' AND password='' UNION SELECT credit_card_number, cvv FROM payments;",1
+"SELECT name, email FROM accounts WHERE id = 10",0
+DROP TABLE users;,1
+"WITH dept_count AS (SELECT department, COUNT(*) AS emp_count FROM employees GROUP BY department) SELECT * FROM dept_count WHERE emp_count > 10",0
+SELECT * FROM users WHERE username = '' OR 1=1 --,1
+SELECT username FROM users WHERE active = 1 ORDER BY created_at DESC LIMIT 10,0
+"' UNION SELECT username, password FROM users --",1
+' OR 'x'='x'#,1
+SELECT COUNT(*) FROM orders WHERE status = 'shipped',0
+' OR EXISTS(SELECT * FROM users WHERE username = 'admin') --,1
+SELECT COUNT(*) FROM orders WHERE status = 'shipped',0
+UPDATE users SET password = 'newpass' WHERE id = 42,0
+SELECT * FROM users WHERE username = 'admin' --,1
+"WITH dept_count AS (SELECT department, COUNT(*) AS emp_count FROM employees GROUP BY department) SELECT * FROM dept_count WHERE emp_count > 10",0
+SELECT * FROM users WHERE id = 5 OR 1=1,1
+"SELECT * FROM accounts WHERE user='admin' AND password='' UNION SELECT credit_card_number, cvv FROM payments;",1
+' OR 1=1; DROP TABLE users; --,1
+' OR '1'='1' -- ,1
+SELECT * FROM users WHERE username = '' OR 1=1 --,1
+' OR 'x'='x'#,1
+"' UNION SELECT username, password FROM users --",1
+' OR '1'='1'/*,1
+SELECT * FROM users WHERE id = 5 OR 1=1,1
+' OR '1'='1'/*,1
+SELECT * FROM users WHERE username = '' OR 1=1 --,1
+"SELECT name, email FROM accounts WHERE id = 10",0
+SELECT * FROM users WHERE username = 'admin' --,1
+' OR EXISTS(SELECT * FROM users WHERE username = 'admin') --,1
+SELECT * FROM users WHERE username = 'admin' AND password = '' OR EXISTS(SELECT * FROM users);,1
+SELECT * FROM users WHERE id = 5,0
+SELECT username FROM users WHERE active = 1 ORDER BY created_at DESC LIMIT 10,0
+SELECT * FROM users WHERE id = 5,0
+"INSERT INTO orders (customer_id, order_date) VALUES (123, '2023-01-01')",0
+"SELECT * FROM accounts WHERE user='admin' AND password='' UNION SELECT credit_card_number, cvv FROM payments;",1
+"SELECT u.name, r.role FROM users u INNER JOIN roles r ON u.role_id = r.id WHERE u.status = 'active'",0
+SELECT * FROM users WHERE id = 5,0
+DROP TABLE users;,1
+SELECT * FROM users WHERE username = '' OR 1=1 --,1
+DROP TABLE users;,1
+admin' -- ,1
+UPDATE users SET password = 'newpass' WHERE id = 42,0
+"SELECT name, email FROM accounts WHERE id = 10",0
+DROP TABLE users;,1
+' OR 'x'='x'#,1
+"SELECT * FROM accounts WHERE user='admin' AND password='' UNION SELECT credit_card_number, cvv FROM payments;",1
+admin' -- ,1
+"' OR 1=1 UNION SELECT null, username, password FROM users --",1
+SELECT * FROM users WHERE username = 'admin' AND password = '' OR EXISTS(SELECT * FROM users);,1
+SELECT COUNT(*) FROM orders WHERE status = 'shipped',0
+SELECT * FROM users WHERE username = 'admin' --,1
+SELECT username FROM users WHERE active = 1 ORDER BY created_at DESC LIMIT 10,0
+SELECT * FROM users WHERE username = '' OR 1=1 --,1
+SELECT * FROM users WHERE id = 5 OR 1=1,1
+"SELECT id, name FROM products WHERE price < 100",0
+SELECT * FROM users WHERE id = 5,0
+' OR EXISTS(SELECT * FROM users WHERE username = 'admin') --,1
+admin' -- ,1
+SELECT * FROM users WHERE username = 'admin' AND password = '' OR EXISTS(SELECT * FROM users);,1
+"' UNION SELECT username, password FROM users --",1
+SELECT * FROM users WHERE username = 'admin' --,1
+' OR EXISTS(SELECT * FROM users WHERE username = 'admin') --,1
+"SELECT * FROM accounts WHERE user='admin' AND password='' UNION SELECT credit_card_number, cvv FROM payments;",1
+"WITH dept_count AS (SELECT department, COUNT(*) AS emp_count FROM employees GROUP BY department) SELECT * FROM dept_count WHERE emp_count > 10",0
+admin' -- ,1
+"' OR 1=1 UNION SELECT null, username, password FROM users --",1
+SELECT * FROM users WHERE username = '' OR 1=1 --,1
+SELECT * FROM users WHERE username = '' OR 1=1 --,1
+"SELECT u.name, r.role FROM users u INNER JOIN roles r ON u.role_id = r.id WHERE u.status = 'active'",0
+"WITH dept_count AS (SELECT department, COUNT(*) AS emp_count FROM employees GROUP BY department) SELECT * FROM dept_count WHERE emp_count > 10",0
+"SELECT u.name, r.role FROM users u INNER JOIN roles r ON u.role_id = r.id WHERE u.status = 'active'",0
+"SELECT name, email FROM accounts WHERE id = 10",0
+"INSERT INTO orders (customer_id, order_date) VALUES (123, '2023-01-01')",0
+' OR 'x'='x'#,1
+' OR 1=1; DROP TABLE users; --,1
+SELECT username FROM users WHERE active = 1 ORDER BY created_at DESC LIMIT 10,0
+SELECT * FROM users WHERE username = '' OR 1=1 --,1
+"' UNION SELECT username, password FROM users --",1
+' OR 1=1; DROP TABLE users; --,1
+' OR '1'='1'/*,1
+SELECT * FROM accounts WHERE user='admin' AND password='' OR '1'='1';,1
+SELECT * FROM users WHERE username = 'admin' AND password = '' OR EXISTS(SELECT * FROM users);,1
+admin' -- ,1
+SELECT * FROM users WHERE username = '' OR 1=1 --,1
+SELECT * FROM users WHERE username = '' OR 1=1 --,1
+admin' -- ,1
+SELECT * FROM customers WHERE email LIKE '%@gmail.com',0
+SELECT * FROM users WHERE username = 'admin' AND password = '' OR EXISTS(SELECT * FROM users);,1
+"SELECT * FROM accounts WHERE user='admin' AND password='' UNION SELECT credit_card_number, cvv FROM payments;",1
+UPDATE users SET password = 'newpass' WHERE id = 42,0
+SELECT username FROM users WHERE active = 1 ORDER BY created_at DESC LIMIT 10,0
+"INSERT INTO orders (customer_id, order_date) VALUES (123, '2023-01-01')",0
+"WITH dept_count AS (SELECT department, COUNT(*) AS emp_count FROM employees GROUP BY department) SELECT * FROM dept_count WHERE emp_count > 10",0
+"SELECT name, email FROM accounts WHERE id = 10",0
+"INSERT INTO orders (customer_id, order_date) VALUES (123, '2023-01-01')",0
+"SELECT u.name, r.role FROM users u INNER JOIN roles r ON u.role_id = r.id WHERE u.status = 'active'",0
+"INSERT INTO orders (customer_id, order_date) VALUES (123, '2023-01-01')",0
+"SELECT name, email FROM accounts WHERE id = 10",0
+SELECT * FROM users WHERE username = 'admin' --,1
+"' UNION SELECT username, password FROM users --",1
+"' UNION SELECT username, password FROM users --",1
+"SELECT * FROM accounts WHERE user='admin' AND password='' UNION SELECT credit_card_number, cvv FROM payments;",1
+DROP TABLE users;,1
+"SELECT id, name FROM products WHERE price < 100",0
+SELECT username FROM users WHERE active = 1 ORDER BY created_at DESC LIMIT 10,0
+"WITH dept_count AS (SELECT department, COUNT(*) AS emp_count FROM employees GROUP BY department) SELECT * FROM dept_count WHERE emp_count > 10",0
+"' OR 1=1 UNION SELECT null, username, password FROM users --",1
+SELECT * FROM users WHERE id = 5,0
+SELECT * FROM customers WHERE email LIKE '%@gmail.com',0
+SELECT * FROM users WHERE username = 'admin' --,1
+SELECT * FROM users WHERE username = '' OR 1=1 --,1
+' OR EXISTS(SELECT * FROM users WHERE username = 'admin') --,1
+' OR EXISTS(SELECT * FROM users WHERE username = 'admin') --,1
+SELECT * FROM accounts WHERE user='admin' AND password='' OR '1'='1';,1
+SELECT COUNT(*) FROM orders WHERE status = 'shipped',0
+SELECT * FROM users WHERE username = 'admin' AND password = '' OR EXISTS(SELECT * FROM users);,1
+' OR '1'='1' -- ,1
+"SELECT u.name, r.role FROM users u INNER JOIN roles r ON u.role_id = r.id WHERE u.status = 'active'",0
+"SELECT name, email FROM accounts WHERE id = 10",0
+"SELECT id, name FROM products WHERE price < 100",0
+"SELECT u.name, r.role FROM users u INNER JOIN roles r ON u.role_id = r.id WHERE u.status = 'active'",0
+' OR '1'='1' -- ,1
+"WITH dept_count AS (SELECT department, COUNT(*) AS emp_count FROM employees GROUP BY department) SELECT * FROM dept_count WHERE emp_count > 10",0
+SELECT * FROM customers WHERE email LIKE '%@gmail.com',0
+"SELECT u.name, r.role FROM users u INNER JOIN roles r ON u.role_id = r.id WHERE u.status = 'active'",0
+' OR EXISTS(SELECT * FROM users WHERE username = 'admin') --,1
+"SELECT id, name FROM products WHERE price < 100",0
+' OR 'x'='x'#,1
+UPDATE users SET password = 'newpass' WHERE id = 42,0
+SELECT * FROM users WHERE id = 5,0
+' OR 1=1; DROP TABLE users; --,1
+SELECT * FROM users WHERE id = 5 OR 1=1,1
+SELECT * FROM users WHERE username = '' OR 1=1 --,1
+"INSERT INTO orders (customer_id, order_date) VALUES (123, '2023-01-01')",0
+SELECT * FROM users WHERE id = 5,0
+SELECT * FROM users WHERE username = 'admin' --,1
+' OR EXISTS(SELECT * FROM users WHERE username = 'admin') --,1
+' OR '1'='1' -- ,1
+"INSERT INTO orders (customer_id, order_date) VALUES (123, '2023-01-01')",0
+' OR 1=1; DROP TABLE users; --,1
+"' OR 1=1 UNION SELECT null, username, password FROM users --",1
+SELECT * FROM accounts WHERE user='admin' AND password='' OR '1'='1';,1
+SELECT * FROM users WHERE username = 'admin' AND password = '' OR EXISTS(SELECT * FROM users);,1
+"' UNION SELECT username, password FROM users --",1
+SELECT * FROM users WHERE username = '' OR 1=1 --,1
+admin' -- ,1
+"SELECT id, name FROM products WHERE price < 100",0
+' OR 'x'='x'#,1
+' OR '1'='1'/*,1
+"SELECT u.name, r.role FROM users u INNER JOIN roles r ON u.role_id = r.id WHERE u.status = 'active'",0
+admin' -- ,1
+' OR '1'='1'/*,1
+' OR '1'='1'/*,1
+DROP TABLE users;,1
+SELECT * FROM users WHERE username = '' OR 1=1 --,1
+' OR EXISTS(SELECT * FROM users WHERE username = 'admin') --,1
+' OR '1'='1' -- ,1
+SELECT * FROM users WHERE id = 5,0
+UPDATE users SET password = 'newpass' WHERE id = 42,0
+SELECT * FROM accounts WHERE user='admin' AND password='' OR '1'='1';,1
+"INSERT INTO orders (customer_id, order_date) VALUES (123, '2023-01-01')",0
+' OR '1'='1' -- ,1
+SELECT * FROM accounts WHERE user='admin' AND password='' OR '1'='1';,1
+"SELECT name, email FROM accounts WHERE id = 10",0
+SELECT * FROM accounts WHERE user='admin' AND password='' OR '1'='1';,1
+SELECT * FROM users WHERE id = 5,0
+SELECT * FROM accounts WHERE user='admin' AND password='' OR '1'='1';,1
+SELECT COUNT(*) FROM orders WHERE status = 'shipped',0
+SELECT username FROM users WHERE active = 1 ORDER BY created_at DESC LIMIT 10,0
+' OR '1'='1'/*,1
+"' UNION SELECT username, password FROM users --",1
+' OR '1'='1' -- ,1
+admin' -- ,1
+SELECT * FROM accounts WHERE user='admin' AND password='' OR '1'='1';,1
+' OR '1'='1'/*,1
+"' UNION SELECT username, password FROM users --",1
+"INSERT INTO orders (customer_id, order_date) VALUES (123, '2023-01-01')",0
+' OR 1=1; DROP TABLE users; --,1
+"' OR 1=1 UNION SELECT null, username, password FROM users --",1
+SELECT * FROM users WHERE id = 5,0
+SELECT * FROM users WHERE id = 5,0
+SELECT * FROM customers WHERE email LIKE '%@gmail.com',0
+SELECT username FROM users WHERE active = 1 ORDER BY created_at DESC LIMIT 10,0
+' OR '1'='1' -- ,1
+SELECT * FROM users WHERE id = 5 OR 1=1,1
+' OR 'x'='x'#,1
+SELECT COUNT(*) FROM orders WHERE status = 'shipped',0
+"' OR 1=1 UNION SELECT null, username, password FROM users --",1
+SELECT * FROM users WHERE username = '' OR 1=1 --,1
+"SELECT name, email FROM accounts WHERE id = 10",0
+' OR EXISTS(SELECT * FROM users WHERE username = 'admin') --,1
+SELECT * FROM users WHERE username = '' OR 1=1 --,1
+"' UNION SELECT username, password FROM users --",1
+SELECT username FROM users WHERE active = 1 ORDER BY created_at DESC LIMIT 10,0
+' OR '1'='1'/*,1
+SELECT * FROM accounts WHERE user='admin' AND password='' OR '1'='1';,1
+' OR '1'='1'/*,1
+UPDATE users SET password = 'newpass' WHERE id = 42,0
+"WITH dept_count AS (SELECT department, COUNT(*) AS emp_count FROM employees GROUP BY department) SELECT * FROM dept_count WHERE emp_count > 10",0
+SELECT * FROM users WHERE username = 'admin' --,1
+' OR EXISTS(SELECT * FROM users WHERE username = 'admin') --,1
+' OR EXISTS(SELECT * FROM users WHERE username = 'admin') --,1
+SELECT * FROM users WHERE id = 5,0
+SELECT * FROM users WHERE id = 5 OR 1=1,1
+SELECT * FROM users WHERE username = 'admin' --,1
+' OR EXISTS(SELECT * FROM users WHERE username = 'admin') --,1
+SELECT username FROM users WHERE active = 1 ORDER BY created_at DESC LIMIT 10,0
+"' OR 1=1 UNION SELECT null, username, password FROM users --",1
+' OR 'x'='x'#,1
+"SELECT name, email FROM accounts WHERE id = 10",0
+"SELECT * FROM accounts WHERE user='admin' AND password='' UNION SELECT credit_card_number, cvv FROM payments;",1
+"SELECT id, name FROM products WHERE price < 100",0
+SELECT * FROM customers WHERE email LIKE '%@gmail.com',0
+"WITH dept_count AS (SELECT department, COUNT(*) AS emp_count FROM employees GROUP BY department) SELECT * FROM dept_count WHERE emp_count > 10",0
+"' UNION SELECT username, password FROM users --",1
+SELECT * FROM accounts WHERE user='admin' AND password='' OR '1'='1';,1
+SELECT COUNT(*) FROM orders WHERE status = 'shipped',0
+"WITH dept_count AS (SELECT department, COUNT(*) AS emp_count FROM employees GROUP BY department) SELECT * FROM dept_count WHERE emp_count > 10",0
+' OR '1'='1' -- ,1
+SELECT * FROM users WHERE username = 'admin' AND password = '' OR EXISTS(SELECT * FROM users);,1
+"' OR 1=1 UNION SELECT null, username, password FROM users --",1
+SELECT * FROM accounts WHERE user='admin' AND password='' OR '1'='1';,1
+admin' -- ,1
+"SELECT * FROM accounts WHERE user='admin' AND password='' UNION SELECT credit_card_number, cvv FROM payments;",1
+"' OR 1=1 UNION SELECT null, username, password FROM users --",1
+"INSERT INTO orders (customer_id, order_date) VALUES (123, '2023-01-01')",0
+' OR 'x'='x'#,1
+SELECT * FROM customers WHERE email LIKE '%@gmail.com',0
+"SELECT id, name FROM products WHERE price < 100",0
+DROP TABLE users;,1
+SELECT * FROM users WHERE username = 'admin' --,1
+"SELECT id, name FROM products WHERE price < 100",0
+SELECT * FROM users WHERE username = 'admin' AND password = '' OR EXISTS(SELECT * FROM users);,1
+admin' -- ,1
+SELECT username FROM users WHERE active = 1 ORDER BY created_at DESC LIMIT 10,0
+' OR '1'='1'/*,1
+"SELECT name, email FROM accounts WHERE id = 10",0
+SELECT COUNT(*) FROM orders WHERE status = 'shipped',0
+SELECT * FROM users WHERE id = 5 OR 1=1,1
+UPDATE users SET password = 'newpass' WHERE id = 42,0
+"' UNION SELECT username, password FROM users --",1
+SELECT * FROM customers WHERE email LIKE '%@gmail.com',0
+"SELECT id, name FROM products WHERE price < 100",0
+"SELECT * FROM accounts WHERE user='admin' AND password='' UNION SELECT credit_card_number, cvv FROM payments;",1
+DROP TABLE users;,1
+' OR '1'='1'/*,1
+"WITH dept_count AS (SELECT department, COUNT(*) AS emp_count FROM employees GROUP BY department) SELECT * FROM dept_count WHERE emp_count > 10",0
+SELECT COUNT(*) FROM orders WHERE status = 'shipped',0
+"SELECT * FROM accounts WHERE user='admin' AND password='' UNION SELECT credit_card_number, cvv FROM payments;",1
+"INSERT INTO orders (customer_id, order_date) VALUES (123, '2023-01-01')",0
+"WITH dept_count AS (SELECT department, COUNT(*) AS emp_count FROM employees GROUP BY department) SELECT * FROM dept_count WHERE emp_count > 10",0
+"' UNION SELECT username, password FROM users --",1
+"SELECT u.name, r.role FROM users u INNER JOIN roles r ON u.role_id = r.id WHERE u.status = 'active'",0
+DROP TABLE users;,1
+SELECT * FROM accounts WHERE user='admin' AND password='' OR '1'='1';,1
+SELECT COUNT(*) FROM orders WHERE status = 'shipped',0
+"' UNION SELECT username, password FROM users --",1
+SELECT * FROM users WHERE username = 'admin' --,1
+' OR '1'='1'/*,1
+SELECT COUNT(*) FROM orders WHERE status = 'shipped',0
+SELECT * FROM accounts WHERE user='admin' AND password='' OR '1'='1';,1
+"' UNION SELECT username, password FROM users --",1
+"INSERT INTO orders (customer_id, order_date) VALUES (123, '2023-01-01')",0
+"SELECT name, email FROM accounts WHERE id = 10",0
+admin' -- ,1
+SELECT * FROM customers WHERE email LIKE '%@gmail.com',0
+UPDATE users SET password = 'newpass' WHERE id = 42,0
+"SELECT id, name FROM products WHERE price < 100",0
+' OR 1=1; DROP TABLE users; --,1
+UPDATE users SET password = 'newpass' WHERE id = 42,0
+SELECT * FROM customers WHERE email LIKE '%@gmail.com',0
+SELECT * FROM users WHERE id = 5 OR 1=1,1
+SELECT * FROM users WHERE id = 5,0
+' OR '1'='1'/*,1
+SELECT username FROM users WHERE active = 1 ORDER BY created_at DESC LIMIT 10,0
+SELECT username FROM users WHERE active = 1 ORDER BY created_at DESC LIMIT 10,0
+SELECT * FROM accounts WHERE user='admin' AND password='' OR '1'='1';,1
+SELECT username FROM users WHERE active = 1 ORDER BY created_at DESC LIMIT 10,0
+SELECT * FROM users WHERE username = '' OR 1=1 --,1
+"' UNION SELECT username, password FROM users --",1
+SELECT * FROM users WHERE username = '' OR 1=1 --,1
+SELECT * FROM users WHERE id = 5,0
+' OR 1=1; DROP TABLE users; --,1
+SELECT COUNT(*) FROM orders WHERE status = 'shipped',0
+DROP TABLE users;,1
+SELECT * FROM accounts WHERE user='admin' AND password='' OR '1'='1';,1
+SELECT * FROM users WHERE username = 'admin' AND password = '' OR EXISTS(SELECT * FROM users);,1
+"WITH dept_count AS (SELECT department, COUNT(*) AS emp_count FROM employees GROUP BY department) SELECT * FROM dept_count WHERE emp_count > 10",0
+SELECT * FROM users WHERE id = 5 OR 1=1,1
+DROP TABLE users;,1
+' OR EXISTS(SELECT * FROM users WHERE username = 'admin') --,1
+SELECT * FROM users WHERE username = 'admin' AND password = '' OR EXISTS(SELECT * FROM users);,1
+"WITH dept_count AS (SELECT department, COUNT(*) AS emp_count FROM employees GROUP BY department) SELECT * FROM dept_count WHERE emp_count > 10",0
+"SELECT * FROM accounts WHERE user='admin' AND password='' UNION SELECT credit_card_number, cvv FROM payments;",1
+DROP TABLE users;,1
+"WITH dept_count AS (SELECT department, COUNT(*) AS emp_count FROM employees GROUP BY department) SELECT * FROM dept_count WHERE emp_count > 10",0
+SELECT username FROM users WHERE active = 1 ORDER BY created_at DESC LIMIT 10,0
+SELECT * FROM users WHERE username = 'admin' AND password = '' OR EXISTS(SELECT * FROM users);,1
+SELECT * FROM users WHERE id = 5 OR 1=1,1
+SELECT * FROM customers WHERE email LIKE '%@gmail.com',0
+"' OR 1=1 UNION SELECT null, username, password FROM users --",1
+SELECT * FROM users WHERE username = 'admin' AND password = '' OR EXISTS(SELECT * FROM users);,1
+SELECT * FROM users WHERE username = '' OR 1=1 --,1
+"' OR 1=1 UNION SELECT null, username, password FROM users --",1
+"' OR 1=1 UNION SELECT null, username, password FROM users --",1
+"SELECT * FROM accounts WHERE user='admin' AND password='' UNION SELECT credit_card_number, cvv FROM payments;",1
+SELECT * FROM users WHERE username = '' OR 1=1 --,1
+SELECT * FROM users WHERE username = 'admin' --,1
+DROP TABLE users;,1
+SELECT * FROM users WHERE username = '' OR 1=1 --,1
+SELECT * FROM users WHERE id = 5,0
+DROP TABLE users;,1
+"SELECT u.name, r.role FROM users u INNER JOIN roles r ON u.role_id = r.id WHERE u.status = 'active'",0
+SELECT * FROM customers WHERE email LIKE '%@gmail.com',0
+"' OR 1=1 UNION SELECT null, username, password FROM users --",1
+"INSERT INTO orders (customer_id, order_date) VALUES (123, '2023-01-01')",0
+SELECT username FROM users WHERE active = 1 ORDER BY created_at DESC LIMIT 10,0
+SELECT * FROM customers WHERE email LIKE '%@gmail.com',0
+SELECT * FROM users WHERE id = 5 OR 1=1,1
+SELECT * FROM users WHERE username = '' OR 1=1 --,1
+"' UNION SELECT username, password FROM users --",1
+UPDATE users SET password = 'newpass' WHERE id = 42,0
+' OR 1=1; DROP TABLE users; --,1
+SELECT * FROM customers WHERE email LIKE '%@gmail.com',0
+"SELECT * FROM accounts WHERE user='admin' AND password='' UNION SELECT credit_card_number, cvv FROM payments;",1
+' OR 'x'='x'#,1
+' OR EXISTS(SELECT * FROM users WHERE username = 'admin') --,1
+"' UNION SELECT username, password FROM users --",1
+' OR 1=1; DROP TABLE users; --,1
+"WITH dept_count AS (SELECT department, COUNT(*) AS emp_count FROM employees GROUP BY department) SELECT * FROM dept_count WHERE emp_count > 10",0
+"SELECT u.name, r.role FROM users u INNER JOIN roles r ON u.role_id = r.id WHERE u.status = 'active'",0
+SELECT * FROM users WHERE id = 5,0
+SELECT * FROM users WHERE id = 5,0
+' OR 1=1; DROP TABLE users; --,1
+"SELECT id, name FROM products WHERE price < 100",0
+"' OR 1=1 UNION SELECT null, username, password FROM users --",1
+SELECT * FROM accounts WHERE user='admin' AND password='' OR '1'='1';,1
+' OR '1'='1' -- ,1
+"INSERT INTO orders (customer_id, order_date) VALUES (123, '2023-01-01')",0
+SELECT * FROM users WHERE id = 5,0
+"SELECT id, name FROM products WHERE price < 100",0
+' OR '1'='1'/*,1
+SELECT * FROM users WHERE id = 5 OR 1=1,1
+SELECT * FROM users WHERE id = 5,0
+' OR '1'='1' -- ,1
+"SELECT name, email FROM accounts WHERE id = 10",0
+' OR '1'='1' -- ,1
+SELECT COUNT(*) FROM orders WHERE status = 'shipped',0
+"SELECT name, email FROM accounts WHERE id = 10",0
+SELECT username FROM users WHERE active = 1 ORDER BY created_at DESC LIMIT 10,0
+"SELECT name, email FROM accounts WHERE id = 10",0
+SELECT * FROM users WHERE id = 5,0
+"' OR 1=1 UNION SELECT null, username, password FROM users --",1
+"SELECT u.name, r.role FROM users u INNER JOIN roles r ON u.role_id = r.id WHERE u.status = 'active'",0
+DROP TABLE users;,1
+"' OR 1=1 UNION SELECT null, username, password FROM users --",1
+SELECT username FROM users WHERE active = 1 ORDER BY created_at DESC LIMIT 10,0
+"SELECT * FROM accounts WHERE user='admin' AND password='' UNION SELECT credit_card_number, cvv FROM payments;",1
+SELECT * FROM accounts WHERE user='admin' AND password='' OR '1'='1';,1
+"SELECT id, name FROM products WHERE price < 100",0
+SELECT * FROM users WHERE username = 'admin' --,1
+SELECT * FROM customers WHERE email LIKE '%@gmail.com',0
+"SELECT name, email FROM accounts WHERE id = 10",0
+SELECT COUNT(*) FROM orders WHERE status = 'shipped',0
+SELECT * FROM customers WHERE email LIKE '%@gmail.com',0
+DROP TABLE users;,1
+UPDATE users SET password = 'newpass' WHERE id = 42,0
+admin' -- ,1
+DROP TABLE users;,1
+SELECT username FROM users WHERE active = 1 ORDER BY created_at DESC LIMIT 10,0
+DROP TABLE users;,1
+SELECT * FROM users WHERE username = 'admin' --,1
+UPDATE users SET password = 'newpass' WHERE id = 42,0
+' OR '1'='1' -- ,1
+SELECT * FROM users WHERE username = 'admin' AND password = '' OR EXISTS(SELECT * FROM users);,1
+DROP TABLE users;,1
+"SELECT name, email FROM accounts WHERE id = 10",0
+UPDATE users SET password = 'newpass' WHERE id = 42,0
+' OR 1=1; DROP TABLE users; --,1
+SELECT * FROM users WHERE username = '' OR 1=1 --,1
+' OR 'x'='x'#,1
+SELECT COUNT(*) FROM orders WHERE status = 'shipped',0
+SELECT COUNT(*) FROM orders WHERE status = 'shipped',0
+"INSERT INTO orders (customer_id, order_date) VALUES (123, '2023-01-01')",0
+"INSERT INTO orders (customer_id, order_date) VALUES (123, '2023-01-01')",0
+' OR '1'='1'/*,1
+SELECT * FROM users WHERE id = 5 OR 1=1,1
+SELECT * FROM users WHERE username = 'admin' --,1
+"SELECT id, name FROM products WHERE price < 100",0
+"SELECT name, email FROM accounts WHERE id = 10",0
+SELECT * FROM customers WHERE email LIKE '%@gmail.com',0
+' OR '1'='1'/*,1
+SELECT * FROM accounts WHERE user='admin' AND password='' OR '1'='1';,1
+SELECT * FROM users WHERE username = 'admin' AND password = '' OR EXISTS(SELECT * FROM users);,1
+SELECT * FROM users WHERE username = 'admin' --,1
+' OR EXISTS(SELECT * FROM users WHERE username = 'admin') --,1
+UPDATE users SET password = 'newpass' WHERE id = 42,0
+SELECT * FROM customers WHERE email LIKE '%@gmail.com',0
+SELECT COUNT(*) FROM orders WHERE status = 'shipped',0
+"' UNION SELECT username, password FROM users --",1
+"SELECT * FROM accounts WHERE user='admin' AND password='' UNION SELECT credit_card_number, cvv FROM payments;",1
+SELECT * FROM users WHERE username = 'admin' --,1
+SELECT * FROM users WHERE id = 5 OR 1=1,1
+"SELECT u.name, r.role FROM users u INNER JOIN roles r ON u.role_id = r.id WHERE u.status = 'active'",0
+SELECT * FROM users WHERE username = '' OR 1=1 --,1
+SELECT * FROM users WHERE username = '' OR 1=1 --,1
+UPDATE users SET password = 'newpass' WHERE id = 42,0
+SELECT COUNT(*) FROM orders WHERE status = 'shipped',0
+SELECT COUNT(*) FROM orders WHERE status = 'shipped',0
+"SELECT * FROM accounts WHERE user='admin' AND password='' UNION SELECT credit_card_number, cvv FROM payments;",1
+"INSERT INTO orders (customer_id, order_date) VALUES (123, '2023-01-01')",0
+SELECT COUNT(*) FROM orders WHERE status = 'shipped',0
+"SELECT id, name FROM products WHERE price < 100",0
+admin' -- ,1
+"SELECT u.name, r.role FROM users u INNER JOIN roles r ON u.role_id = r.id WHERE u.status = 'active'",0
+SELECT * FROM customers WHERE email LIKE '%@gmail.com',0
+' OR EXISTS(SELECT * FROM users WHERE username = 'admin') --,1
+"SELECT * FROM accounts WHERE user='admin' AND password='' UNION SELECT credit_card_number, cvv FROM payments;",1
+' OR '1'='1'/*,1
+' OR 1=1; DROP TABLE users; --,1
+"SELECT name, email FROM accounts WHERE id = 10",0
+"INSERT INTO orders (customer_id, order_date) VALUES (123, '2023-01-01')",0
+SELECT * FROM users WHERE username = '' OR 1=1 --,1
+SELECT * FROM customers WHERE email LIKE '%@gmail.com',0
+"' OR 1=1 UNION SELECT null, username, password FROM users --",1
+"' OR 1=1 UNION SELECT null, username, password FROM users --",1
+SELECT * FROM customers WHERE email LIKE '%@gmail.com',0
+"' UNION SELECT username, password FROM users --",1
+' OR '1'='1' -- ,1
+' OR 1=1; DROP TABLE users; --,1
+"SELECT * FROM accounts WHERE user='admin' AND password='' UNION SELECT credit_card_number, cvv FROM payments;",1
+SELECT * FROM users WHERE username = 'admin' AND password = '' OR EXISTS(SELECT * FROM users);,1
+SELECT * FROM users WHERE username = 'admin' --,1
+SELECT * FROM users WHERE username = '' OR 1=1 --,1
+SELECT * FROM accounts WHERE user='admin' AND password='' OR '1'='1';,1
+' OR '1'='1' -- ,1
+"SELECT u.name, r.role FROM users u INNER JOIN roles r ON u.role_id = r.id WHERE u.status = 'active'",0
+UPDATE users SET password = 'newpass' WHERE id = 42,0
+"SELECT * FROM accounts WHERE user='admin' AND password='' UNION SELECT credit_card_number, cvv FROM payments;",1
+DROP TABLE users;,1
+' OR '1'='1' -- ,1
+SELECT username FROM users WHERE active = 1 ORDER BY created_at DESC LIMIT 10,0
+"SELECT id, name FROM products WHERE price < 100",0
+"INSERT INTO orders (customer_id, order_date) VALUES (123, '2023-01-01')",0
+SELECT COUNT(*) FROM orders WHERE status = 'shipped',0
+SELECT * FROM accounts WHERE user='admin' AND password='' OR '1'='1';,1
+SELECT * FROM accounts WHERE user='admin' AND password='' OR '1'='1';,1
+SELECT * FROM users WHERE id = 5 OR 1=1,1
+' OR '1'='1'/*,1
+' OR EXISTS(SELECT * FROM users WHERE username = 'admin') --,1
+SELECT COUNT(*) FROM orders WHERE status = 'shipped',0
+"WITH dept_count AS (SELECT department, COUNT(*) AS emp_count FROM employees GROUP BY department) SELECT * FROM dept_count WHERE emp_count > 10",0
+' OR EXISTS(SELECT * FROM users WHERE username = 'admin') --,1
+"' OR 1=1 UNION SELECT null, username, password FROM users --",1
+SELECT username FROM users WHERE active = 1 ORDER BY created_at DESC LIMIT 10,0
+SELECT * FROM users WHERE username = 'admin' AND password = '' OR EXISTS(SELECT * FROM users);,1
+' OR 1=1; DROP TABLE users; --,1
+' OR '1'='1'/*,1
+SELECT * FROM customers WHERE email LIKE '%@gmail.com',0
+SELECT * FROM accounts WHERE user='admin' AND password='' OR '1'='1';,1
+SELECT * FROM users WHERE id = 5 OR 1=1,1
+' OR '1'='1'/*,1
+"SELECT name, email FROM accounts WHERE id = 10",0
+"SELECT u.name, r.role FROM users u INNER JOIN roles r ON u.role_id = r.id WHERE u.status = 'active'",0
+' OR 'x'='x'#,1
+"SELECT * FROM accounts WHERE user='admin' AND password='' UNION SELECT credit_card_number, cvv FROM payments;",1
+"INSERT INTO orders (customer_id, order_date) VALUES (123, '2023-01-01')",0
+"WITH dept_count AS (SELECT department, COUNT(*) AS emp_count FROM employees GROUP BY department) SELECT * FROM dept_count WHERE emp_count > 10",0
+"SELECT u.name, r.role FROM users u INNER JOIN roles r ON u.role_id = r.id WHERE u.status = 'active'",0
+DROP TABLE users;,1
+"WITH dept_count AS (SELECT department, COUNT(*) AS emp_count FROM employees GROUP BY department) SELECT * FROM dept_count WHERE emp_count > 10",0
+SELECT * FROM accounts WHERE user='admin' AND password='' OR '1'='1';,1
+"SELECT u.name, r.role FROM users u INNER JOIN roles r ON u.role_id = r.id WHERE u.status = 'active'",0
+"SELECT * FROM accounts WHERE user='admin' AND password='' UNION SELECT credit_card_number, cvv FROM payments;",1
+"' OR 1=1 UNION SELECT null, username, password FROM users --",1
+SELECT * FROM users WHERE username = 'admin' AND password = '' OR EXISTS(SELECT * FROM users);,1
+SELECT * FROM users WHERE username = 'admin' AND password = '' OR EXISTS(SELECT * FROM users);,1
+SELECT * FROM users WHERE username = 'admin' AND password = '' OR EXISTS(SELECT * FROM users);,1
+"' OR 1=1 UNION SELECT null, username, password FROM users --",1
+' OR '1'='1' -- ,1
+SELECT username FROM users WHERE active = 1 ORDER BY created_at DESC LIMIT 10,0
+DROP TABLE users;,1
+"WITH dept_count AS (SELECT department, COUNT(*) AS emp_count FROM employees GROUP BY department) SELECT * FROM dept_count WHERE emp_count > 10",0
+' OR 1=1; DROP TABLE users; --,1
+"SELECT id, name FROM products WHERE price < 100",0
+"SELECT id, name FROM products WHERE price < 100",0
+' OR 1=1; DROP TABLE users; --,1
+SELECT COUNT(*) FROM orders WHERE status = 'shipped',0
+' OR '1'='1'/*,1
+SELECT * FROM users WHERE username = 'admin' --,1
+' OR '1'='1'/*,1
+' OR '1'='1'/*,1
+DROP TABLE users;,1
+"INSERT INTO orders (customer_id, order_date) VALUES (123, '2023-01-01')",0
+SELECT username FROM users WHERE active = 1 ORDER BY created_at DESC LIMIT 10,0
+SELECT username FROM users WHERE active = 1 ORDER BY created_at DESC LIMIT 10,0
+SELECT * FROM users WHERE username = 'admin' --,1
+admin' -- ,1
+admin' -- ,1
+"INSERT INTO orders (customer_id, order_date) VALUES (123, '2023-01-01')",0
+"SELECT u.name, r.role FROM users u INNER JOIN roles r ON u.role_id = r.id WHERE u.status = 'active'",0
+SELECT * FROM accounts WHERE user='admin' AND password='' OR '1'='1';,1
+' OR EXISTS(SELECT * FROM users WHERE username = 'admin') --,1
+SELECT * FROM users WHERE username = '' OR 1=1 --,1
+admin' -- ,1
+' OR 'x'='x'#,1
+SELECT * FROM users WHERE id = 5,0
+"SELECT name, email FROM accounts WHERE id = 10",0
+admin' -- ,1
+"WITH dept_count AS (SELECT department, COUNT(*) AS emp_count FROM employees GROUP BY department) SELECT * FROM dept_count WHERE emp_count > 10",0
+UPDATE users SET password = 'newpass' WHERE id = 42,0
+SELECT * FROM users WHERE username = 'admin' AND password = '' OR EXISTS(SELECT * FROM users);,1
+SELECT * FROM users WHERE username = '' OR 1=1 --,1
+UPDATE users SET password = 'newpass' WHERE id = 42,0
+SELECT * FROM users WHERE username = 'admin' --,1
+SELECT * FROM customers WHERE email LIKE '%@gmail.com',0
+' OR '1'='1'/*,1
+SELECT COUNT(*) FROM orders WHERE status = 'shipped',0
+DROP TABLE users;,1
+"SELECT id, name FROM products WHERE price < 100",0
+SELECT COUNT(*) FROM orders WHERE status = 'shipped',0
+SELECT * FROM users WHERE username = 'admin' AND password = '' OR EXISTS(SELECT * FROM users);,1
+UPDATE users SET password = 'newpass' WHERE id = 42,0
+"SELECT id, name FROM products WHERE price < 100",0
+DROP TABLE users;,1
+"' UNION SELECT username, password FROM users --",1
+' OR 1=1; DROP TABLE users; --,1
+"SELECT u.name, r.role FROM users u INNER JOIN roles r ON u.role_id = r.id WHERE u.status = 'active'",0
+SELECT * FROM accounts WHERE user='admin' AND password='' OR '1'='1';,1
+SELECT * FROM customers WHERE email LIKE '%@gmail.com',0
+"SELECT name, email FROM accounts WHERE id = 10",0
+"SELECT u.name, r.role FROM users u INNER JOIN roles r ON u.role_id = r.id WHERE u.status = 'active'",0
+"WITH dept_count AS (SELECT department, COUNT(*) AS emp_count FROM employees GROUP BY department) SELECT * FROM dept_count WHERE emp_count > 10",0
+DROP TABLE users;,1
+"' OR 1=1 UNION SELECT null, username, password FROM users --",1
+"WITH dept_count AS (SELECT department, COUNT(*) AS emp_count FROM employees GROUP BY department) SELECT * FROM dept_count WHERE emp_count > 10",0
+SELECT * FROM users WHERE username = 'admin' --,1
+' OR 'x'='x'#,1
+DROP TABLE users;,1
+"SELECT * FROM accounts WHERE user='admin' AND password='' UNION SELECT credit_card_number, cvv FROM payments;",1
+SELECT * FROM users WHERE username = '' OR 1=1 --,1
+' OR '1'='1'/*,1
+' OR 1=1; DROP TABLE users; --,1
+SELECT * FROM users WHERE username = 'admin' --,1
+SELECT * FROM users WHERE username = '' OR 1=1 --,1
+"SELECT u.name, r.role FROM users u INNER JOIN roles r ON u.role_id = r.id WHERE u.status = 'active'",0
+' OR 1=1; DROP TABLE users; --,1
+"' OR 1=1 UNION SELECT null, username, password FROM users --",1
+"SELECT u.name, r.role FROM users u INNER JOIN roles r ON u.role_id = r.id WHERE u.status = 'active'",0
+UPDATE users SET password = 'newpass' WHERE id = 42,0
+SELECT * FROM users WHERE id = 5 OR 1=1,1
+"' OR 1=1 UNION SELECT null, username, password FROM users --",1
+"WITH dept_count AS (SELECT department, COUNT(*) AS emp_count FROM employees GROUP BY department) SELECT * FROM dept_count WHERE emp_count > 10",0
+' OR '1'='1'/*,1
+DROP TABLE users;,1
+SELECT * FROM users WHERE id = 5 OR 1=1,1
+SELECT username FROM users WHERE active = 1 ORDER BY created_at DESC LIMIT 10,0
+admin' -- ,1
+admin' -- ,1
+' OR EXISTS(SELECT * FROM users WHERE username = 'admin') --,1
+"SELECT id, name FROM products WHERE price < 100",0
+SELECT * FROM users WHERE id = 5 OR 1=1,1
+SELECT username FROM users WHERE active = 1 ORDER BY created_at DESC LIMIT 10,0
+SELECT * FROM customers WHERE email LIKE '%@gmail.com',0
+' OR 1=1; DROP TABLE users; --,1
+"' UNION SELECT username, password FROM users --",1
+' OR 'x'='x'#,1
+' OR '1'='1' -- ,1
+"SELECT u.name, r.role FROM users u INNER JOIN roles r ON u.role_id = r.id WHERE u.status = 'active'",0
+SELECT username FROM users WHERE active = 1 ORDER BY created_at DESC LIMIT 10,0
+' OR '1'='1' -- ,1
+"SELECT id, name FROM products WHERE price < 100",0
+"INSERT INTO orders (customer_id, order_date) VALUES (123, '2023-01-01')",0
+SELECT COUNT(*) FROM orders WHERE status = 'shipped',0
+"' OR 1=1 UNION SELECT null, username, password FROM users --",1
+' OR EXISTS(SELECT * FROM users WHERE username = 'admin') --,1
+"INSERT INTO orders (customer_id, order_date) VALUES (123, '2023-01-01')",0
+UPDATE users SET password = 'newpass' WHERE id = 42,0
+SELECT * FROM accounts WHERE user='admin' AND password='' OR '1'='1';,1
+UPDATE users SET password = 'newpass' WHERE id = 42,0
+SELECT * FROM users WHERE id = 5 OR 1=1,1
+SELECT * FROM users WHERE username = '' OR 1=1 --,1
+' OR 'x'='x'#,1
+admin' -- ,1
+' OR EXISTS(SELECT * FROM users WHERE username = 'admin') --,1
+SELECT COUNT(*) FROM orders WHERE status = 'shipped',0
+"SELECT name, email FROM accounts WHERE id = 10",0
+' OR '1'='1'/*,1
+UPDATE users SET password = 'newpass' WHERE id = 42,0
+SELECT username FROM users WHERE active = 1 ORDER BY created_at DESC LIMIT 10,0
+SELECT COUNT(*) FROM orders WHERE status = 'shipped',0
+' OR 'x'='x'#,1
+"' OR 1=1 UNION SELECT null, username, password FROM users --",1
+SELECT * FROM users WHERE username = 'admin' --,1
+"' OR 1=1 UNION SELECT null, username, password FROM users --",1
+SELECT * FROM users WHERE id = 5,0
+admin' -- ,1
+DROP TABLE users;,1
+"' OR 1=1 UNION SELECT null, username, password FROM users --",1
+' OR '1'='1' -- ,1
+UPDATE users SET password = 'newpass' WHERE id = 42,0
+SELECT * FROM users WHERE username = 'admin' AND password = '' OR EXISTS(SELECT * FROM users);,1
+"INSERT INTO orders (customer_id, order_date) VALUES (123, '2023-01-01')",0
+SELECT * FROM users WHERE id = 5,0
+DROP TABLE users;,1
+' OR '1'='1' -- ,1
+SELECT username FROM users WHERE active = 1 ORDER BY created_at DESC LIMIT 10,0
+' OR '1'='1' -- ,1
+' OR 1=1; DROP TABLE users; --,1
+SELECT * FROM users WHERE id = 5,0
+SELECT username FROM users WHERE active = 1 ORDER BY created_at DESC LIMIT 10,0
+"' UNION SELECT username, password FROM users --",1
+"SELECT id, name FROM products WHERE price < 100",0
+SELECT * FROM users WHERE username = 'admin' AND password = '' OR EXISTS(SELECT * FROM users);,1
+SELECT * FROM users WHERE username = '' OR 1=1 --,1
+' OR 1=1; DROP TABLE users; --,1
+SELECT * FROM users WHERE username = '' OR 1=1 --,1
+DROP TABLE users;,1
+"WITH dept_count AS (SELECT department, COUNT(*) AS emp_count FROM employees GROUP BY department) SELECT * FROM dept_count WHERE emp_count > 10",0
+SELECT * FROM users WHERE id = 5 OR 1=1,1
+SELECT * FROM users WHERE username = 'admin' --,1
+admin' -- ,1
+' OR 'x'='x'#,1
+' OR '1'='1' -- ,1
+' OR '1'='1'/*,1
+' OR EXISTS(SELECT * FROM users WHERE username = 'admin') --,1
+SELECT * FROM customers WHERE email LIKE '%@gmail.com',0
+"SELECT id, name FROM products WHERE price < 100",0
+"SELECT id, name FROM products WHERE price < 100",0
+"SELECT * FROM accounts WHERE user='admin' AND password='' UNION SELECT credit_card_number, cvv FROM payments;",1
+SELECT * FROM users WHERE username = '' OR 1=1 --,1
+SELECT * FROM accounts WHERE user='admin' AND password='' OR '1'='1';,1
+SELECT * FROM users WHERE username = '' OR 1=1 --,1
+"' OR 1=1 UNION SELECT null, username, password FROM users --",1
+' OR '1'='1'/*,1
+SELECT username FROM users WHERE active = 1 ORDER BY created_at DESC LIMIT 10,0
+SELECT COUNT(*) FROM orders WHERE status = 'shipped',0
+' OR '1'='1' -- ,1
+SELECT * FROM users WHERE username = '' OR 1=1 --,1
+SELECT * FROM accounts WHERE user='admin' AND password='' OR '1'='1';,1
+"WITH dept_count AS (SELECT department, COUNT(*) AS emp_count FROM employees GROUP BY department) SELECT * FROM dept_count WHERE emp_count > 10",0
+' OR 1=1; DROP TABLE users; --,1
+' OR '1'='1'/*,1
+' OR 1=1; DROP TABLE users; --,1
+' OR 1=1; DROP TABLE users; --,1
+' OR EXISTS(SELECT * FROM users WHERE username = 'admin') --,1
+SELECT * FROM users WHERE username = 'admin' AND password = '' OR EXISTS(SELECT * FROM users);,1
+SELECT * FROM users WHERE id = 5 OR 1=1,1
+SELECT * FROM users WHERE username = 'admin' AND password = '' OR EXISTS(SELECT * FROM users);,1
+' OR 'x'='x'#,1
+"WITH dept_count AS (SELECT department, COUNT(*) AS emp_count FROM employees GROUP BY department) SELECT * FROM dept_count WHERE emp_count > 10",0
+"WITH dept_count AS (SELECT department, COUNT(*) AS emp_count FROM employees GROUP BY department) SELECT * FROM dept_count WHERE emp_count > 10",0
+"INSERT INTO orders (customer_id, order_date) VALUES (123, '2023-01-01')",0
+"SELECT id, name FROM products WHERE price < 100",0
+SELECT * FROM users WHERE username = 'admin' --,1
+' OR 'x'='x'#,1
+admin' -- ,1
+SELECT * FROM users WHERE id = 5,0
+"SELECT id, name FROM products WHERE price < 100",0
+SELECT * FROM users WHERE id = 5 OR 1=1,1
+' OR '1'='1' -- ,1
+DROP TABLE users;,1
+SELECT * FROM users WHERE id = 5,0
+"SELECT name, email FROM accounts WHERE id = 10",0
+"SELECT u.name, r.role FROM users u INNER JOIN roles r ON u.role_id = r.id WHERE u.status = 'active'",0
+SELECT * FROM customers WHERE email LIKE '%@gmail.com',0
+SELECT * FROM users WHERE username = 'admin' AND password = '' OR EXISTS(SELECT * FROM users);,1
+"SELECT u.name, r.role FROM users u INNER JOIN roles r ON u.role_id = r.id WHERE u.status = 'active'",0
+"' UNION SELECT username, password FROM users --",1
+SELECT * FROM users WHERE username = '' OR 1=1 --,1
+SELECT * FROM users WHERE username = 'admin' AND password = '' OR EXISTS(SELECT * FROM users);,1
+SELECT * FROM users WHERE username = 'admin' --,1
+"INSERT INTO orders (customer_id, order_date) VALUES (123, '2023-01-01')",0
+"SELECT id, name FROM products WHERE price < 100",0
+"SELECT u.name, r.role FROM users u INNER JOIN roles r ON u.role_id = r.id WHERE u.status = 'active'",0
+"WITH dept_count AS (SELECT department, COUNT(*) AS emp_count FROM employees GROUP BY department) SELECT * FROM dept_count WHERE emp_count > 10",0
+admin' -- ,1
+"SELECT name, email FROM accounts WHERE id = 10",0
+"SELECT u.name, r.role FROM users u INNER JOIN roles r ON u.role_id = r.id WHERE u.status = 'active'",0
+' OR EXISTS(SELECT * FROM users WHERE username = 'admin') --,1
+SELECT * FROM customers WHERE email LIKE '%@gmail.com',0
+"SELECT name, email FROM accounts WHERE id = 10",0
+DROP TABLE users;,1
+SELECT * FROM users WHERE id = 5 OR 1=1,1
+SELECT * FROM accounts WHERE user='admin' AND password='' OR '1'='1';,1
+"' OR 1=1 UNION SELECT null, username, password FROM users --",1
+' OR '1'='1'/*,1
+' OR 'x'='x'#,1
+SELECT * FROM users WHERE id = 5,0
+SELECT * FROM users WHERE username = 'admin' AND password = '' OR EXISTS(SELECT * FROM users);,1
+SELECT * FROM users WHERE id = 5 OR 1=1,1
+UPDATE users SET password = 'newpass' WHERE id = 42,0
+' OR '1'='1' -- ,1
+SELECT * FROM users WHERE username = '' OR 1=1 --,1
+"SELECT * FROM accounts WHERE user='admin' AND password='' UNION SELECT credit_card_number, cvv FROM payments;",1
+"SELECT id, name FROM products WHERE price < 100",0
+"SELECT u.name, r.role FROM users u INNER JOIN roles r ON u.role_id = r.id WHERE u.status = 'active'",0
+"INSERT INTO orders (customer_id, order_date) VALUES (123, '2023-01-01')",0
+admin' -- ,1
+"WITH dept_count AS (SELECT department, COUNT(*) AS emp_count FROM employees GROUP BY department) SELECT * FROM dept_count WHERE emp_count > 10",0
+SELECT * FROM users WHERE username = 'admin' AND password = '' OR EXISTS(SELECT * FROM users);,1
+SELECT COUNT(*) FROM orders WHERE status = 'shipped',0
+SELECT username FROM users WHERE active = 1 ORDER BY created_at DESC LIMIT 10,0
+"WITH dept_count AS (SELECT department, COUNT(*) AS emp_count FROM employees GROUP BY department) SELECT * FROM dept_count WHERE emp_count > 10",0
+"' UNION SELECT username, password FROM users --",1
+SELECT * FROM users WHERE username = 'admin' AND password = '' OR EXISTS(SELECT * FROM users);,1
+' OR 'x'='x'#,1
+SELECT COUNT(*) FROM orders WHERE status = 'shipped',0
+SELECT username FROM users WHERE active = 1 ORDER BY created_at DESC LIMIT 10,0
+' OR 'x'='x'#,1
+' OR '1'='1'/*,1
+SELECT * FROM accounts WHERE user='admin' AND password='' OR '1'='1';,1
+' OR 'x'='x'#,1
+"INSERT INTO orders (customer_id, order_date) VALUES (123, '2023-01-01')",0
+"' UNION SELECT username, password FROM users --",1
+SELECT * FROM users WHERE username = 'admin' --,1
+SELECT COUNT(*) FROM orders WHERE status = 'shipped',0
+admin' -- ,1
+"' OR 1=1 UNION SELECT null, username, password FROM users --",1
+' OR 1=1; DROP TABLE users; --,1
+' OR '1'='1' -- ,1
+"SELECT * FROM accounts WHERE user='admin' AND password='' UNION SELECT credit_card_number, cvv FROM payments;",1
+"SELECT * FROM accounts WHERE user='admin' AND password='' UNION SELECT credit_card_number, cvv FROM payments;",1
+' OR '1'='1' -- ,1
+SELECT * FROM users WHERE id = 5 OR 1=1,1
+SELECT * FROM users WHERE id = 5,0
+admin' -- ,1
+admin' -- ,1
+admin' -- ,1
+SELECT * FROM users WHERE username = 'admin' --,1
+SELECT * FROM accounts WHERE user='admin' AND password='' OR '1'='1';,1
+"INSERT INTO orders (customer_id, order_date) VALUES (123, '2023-01-01')",0
+SELECT * FROM users WHERE username = '' OR 1=1 --,1
+SELECT * FROM users WHERE username = 'admin' AND password = '' OR EXISTS(SELECT * FROM users);,1
+SELECT * FROM accounts WHERE user='admin' AND password='' OR '1'='1';,1
+UPDATE users SET password = 'newpass' WHERE id = 42,0
+' OR EXISTS(SELECT * FROM users WHERE username = 'admin') --,1
+' OR 1=1; DROP TABLE users; --,1
+UPDATE users SET password = 'newpass' WHERE id = 42,0
+"SELECT name, email FROM accounts WHERE id = 10",0
+UPDATE users SET password = 'newpass' WHERE id = 42,0
+"WITH dept_count AS (SELECT department, COUNT(*) AS emp_count FROM employees GROUP BY department) SELECT * FROM dept_count WHERE emp_count > 10",0
+admin' -- ,1
+SELECT * FROM customers WHERE email LIKE '%@gmail.com',0
+"' UNION SELECT username, password FROM users --",1
+"INSERT INTO orders (customer_id, order_date) VALUES (123, '2023-01-01')",0
+UPDATE users SET password = 'newpass' WHERE id = 42,0
+admin' -- ,1
+SELECT * FROM accounts WHERE user='admin' AND password='' OR '1'='1';,1
+' OR 1=1; DROP TABLE users; --,1
+"' UNION SELECT username, password FROM users --",1
+' OR '1'='1' -- ,1
+"SELECT id, name FROM products WHERE price < 100",0
+"' UNION SELECT username, password FROM users --",1
+"INSERT INTO orders (customer_id, order_date) VALUES (123, '2023-01-01')",0
+SELECT * FROM users WHERE id = 5,0
+"INSERT INTO orders (customer_id, order_date) VALUES (123, '2023-01-01')",0
+' OR 1=1; DROP TABLE users; --,1
+' OR 'x'='x'#,1
+DROP TABLE users;,1
+' OR 1=1; DROP TABLE users; --,1
+SELECT * FROM accounts WHERE user='admin' AND password='' OR '1'='1';,1
+SELECT * FROM customers WHERE email LIKE '%@gmail.com',0
+"' OR 1=1 UNION SELECT null, username, password FROM users --",1
+"SELECT u.name, r.role FROM users u INNER JOIN roles r ON u.role_id = r.id WHERE u.status = 'active'",0
+"INSERT INTO orders (customer_id, order_date) VALUES (123, '2023-01-01')",0
+"' UNION SELECT username, password FROM users --",1
+' OR EXISTS(SELECT * FROM users WHERE username = 'admin') --,1
+SELECT * FROM users WHERE username = 'admin' AND password = '' OR EXISTS(SELECT * FROM users);,1
+UPDATE users SET password = 'newpass' WHERE id = 42,0
+"SELECT u.name, r.role FROM users u INNER JOIN roles r ON u.role_id = r.id WHERE u.status = 'active'",0
+' OR '1'='1' -- ,1
+UPDATE users SET password = 'newpass' WHERE id = 42,0
+' OR EXISTS(SELECT * FROM users WHERE username = 'admin') --,1
+DROP TABLE users;,1
+"WITH dept_count AS (SELECT department, COUNT(*) AS emp_count FROM employees GROUP BY department) SELECT * FROM dept_count WHERE emp_count > 10",0
+SELECT * FROM accounts WHERE user='admin' AND password='' OR '1'='1';,1
+SELECT username FROM users WHERE active = 1 ORDER BY created_at DESC LIMIT 10,0
+UPDATE users SET password = 'newpass' WHERE id = 42,0
+"' UNION SELECT username, password FROM users --",1
+SELECT * FROM users WHERE id = 5,0
+"INSERT INTO orders (customer_id, order_date) VALUES (123, '2023-01-01')",0
+"INSERT INTO orders (customer_id, order_date) VALUES (123, '2023-01-01')",0
+' OR 1=1; DROP TABLE users; --,1
+"SELECT u.name, r.role FROM users u INNER JOIN roles r ON u.role_id = r.id WHERE u.status = 'active'",0
+' OR EXISTS(SELECT * FROM users WHERE username = 'admin') --,1
+"' OR 1=1 UNION SELECT null, username, password FROM users --",1
+SELECT COUNT(*) FROM orders WHERE status = 'shipped',0
+SELECT * FROM users WHERE username = 'admin' AND password = '' OR EXISTS(SELECT * FROM users);,1
+SELECT username FROM users WHERE active = 1 ORDER BY created_at DESC LIMIT 10,0
+admin' -- ,1
+"SELECT name, email FROM accounts WHERE id = 10",0
+"INSERT INTO orders (customer_id, order_date) VALUES (123, '2023-01-01')",0
+' OR '1'='1' -- ,1
+DROP TABLE users;,1
+SELECT * FROM users WHERE username = 'admin' AND password = '' OR EXISTS(SELECT * FROM users);,1
+"SELECT name, email FROM accounts WHERE id = 10",0
+' OR '1'='1'/*,1
+' OR EXISTS(SELECT * FROM users WHERE username = 'admin') --,1
+"WITH dept_count AS (SELECT department, COUNT(*) AS emp_count FROM employees GROUP BY department) SELECT * FROM dept_count WHERE emp_count > 10",0
+' OR '1'='1'/*,1
+"' OR 1=1 UNION SELECT null, username, password FROM users --",1
+' OR 'x'='x'#,1
+' OR 'x'='x'#,1
+SELECT * FROM users WHERE username = '' OR 1=1 --,1
+' OR '1'='1'/*,1
+' OR '1'='1' -- ,1
+"SELECT * FROM accounts WHERE user='admin' AND password='' UNION SELECT credit_card_number, cvv FROM payments;",1
+"SELECT * FROM accounts WHERE user='admin' AND password='' UNION SELECT credit_card_number, cvv FROM payments;",1
+SELECT * FROM users WHERE username = 'admin' --,1
+' OR EXISTS(SELECT * FROM users WHERE username = 'admin') --,1
+DROP TABLE users;,1
+SELECT * FROM users WHERE username = 'admin' --,1
+SELECT * FROM users WHERE username = 'admin' AND password = '' OR EXISTS(SELECT * FROM users);,1
+SELECT * FROM users WHERE username = 'admin' AND password = '' OR EXISTS(SELECT * FROM users);,1
+"' UNION SELECT username, password FROM users --",1
+"SELECT * FROM accounts WHERE user='admin' AND password='' UNION SELECT credit_card_number, cvv FROM payments;",1
+SELECT * FROM accounts WHERE user='admin' AND password='' OR '1'='1';,1
+"SELECT * FROM accounts WHERE user='admin' AND password='' UNION SELECT credit_card_number, cvv FROM payments;",1
+SELECT COUNT(*) FROM orders WHERE status = 'shipped',0
+"SELECT id, name FROM products WHERE price < 100",0
+"SELECT * FROM accounts WHERE user='admin' AND password='' UNION SELECT credit_card_number, cvv FROM payments;",1
+' OR '1'='1' -- ,1
+SELECT * FROM users WHERE username = 'admin' --,1
+' OR '1'='1' -- ,1
+DROP TABLE users;,1
+' OR '1'='1'/*,1
+"SELECT u.name, r.role FROM users u INNER JOIN roles r ON u.role_id = r.id WHERE u.status = 'active'",0
+"INSERT INTO orders (customer_id, order_date) VALUES (123, '2023-01-01')",0
+SELECT * FROM users WHERE username = 'admin' AND password = '' OR EXISTS(SELECT * FROM users);,1
+"SELECT * FROM accounts WHERE user='admin' AND password='' UNION SELECT credit_card_number, cvv FROM payments;",1
+"WITH dept_count AS (SELECT department, COUNT(*) AS emp_count FROM employees GROUP BY department) SELECT * FROM dept_count WHERE emp_count > 10",0
+' OR EXISTS(SELECT * FROM users WHERE username = 'admin') --,1
+SELECT * FROM users WHERE id = 5 OR 1=1,1
+' OR '1'='1' -- ,1
+' OR 'x'='x'#,1
+' OR 'x'='x'#,1
+"SELECT * FROM accounts WHERE user='admin' AND password='' UNION SELECT credit_card_number, cvv FROM payments;",1
+SELECT * FROM users WHERE id = 5 OR 1=1,1
+' OR '1'='1' -- ,1
+SELECT * FROM customers WHERE email LIKE '%@gmail.com',0
+"' UNION SELECT username, password FROM users --",1
+"SELECT u.name, r.role FROM users u INNER JOIN roles r ON u.role_id = r.id WHERE u.status = 'active'",0
+SELECT * FROM users WHERE username = 'admin' --,1
+DROP TABLE users;,1
+DROP TABLE users;,1
+SELECT * FROM users WHERE username = 'admin' AND password = '' OR EXISTS(SELECT * FROM users);,1
+SELECT * FROM users WHERE username = 'admin' AND password = '' OR EXISTS(SELECT * FROM users);,1
+SELECT * FROM users WHERE id = 5,0
+SELECT COUNT(*) FROM orders WHERE status = 'shipped',0
+' OR EXISTS(SELECT * FROM users WHERE username = 'admin') --,1
+SELECT * FROM users WHERE id = 5,0
+' OR 'x'='x'#,1
+SELECT * FROM users WHERE id = 5,0
+SELECT * FROM customers WHERE email LIKE '%@gmail.com',0
+SELECT * FROM customers WHERE email LIKE '%@gmail.com',0
+SELECT * FROM customers WHERE email LIKE '%@gmail.com',0
+"SELECT name, email FROM accounts WHERE id = 10",0
+SELECT * FROM users WHERE username = 'admin' --,1
+DROP TABLE users;,1
+SELECT * FROM users WHERE username = '' OR 1=1 --,1
+' OR 'x'='x'#,1
+' OR 1=1; DROP TABLE users; --,1
+SELECT COUNT(*) FROM orders WHERE status = 'shipped',0
+SELECT COUNT(*) FROM orders WHERE status = 'shipped',0
+SELECT * FROM users WHERE username = 'admin' AND password = '' OR EXISTS(SELECT * FROM users);,1
+"INSERT INTO orders (customer_id, order_date) VALUES (123, '2023-01-01')",0
+SELECT username FROM users WHERE active = 1 ORDER BY created_at DESC LIMIT 10,0
+"WITH dept_count AS (SELECT department, COUNT(*) AS emp_count FROM employees GROUP BY department) SELECT * FROM dept_count WHERE emp_count > 10",0
+SELECT * FROM accounts WHERE user='admin' AND password='' OR '1'='1';,1
+"SELECT u.name, r.role FROM users u INNER JOIN roles r ON u.role_id = r.id WHERE u.status = 'active'",0
+admin' -- ,1
+admin' -- ,1
+' OR '1'='1' -- ,1
+"WITH dept_count AS (SELECT department, COUNT(*) AS emp_count FROM employees GROUP BY department) SELECT * FROM dept_count WHERE emp_count > 10",0
+SELECT * FROM users WHERE username = 'admin' AND password = '' OR EXISTS(SELECT * FROM users);,1
+"SELECT id, name FROM products WHERE price < 100",0
+admin' -- ,1
+"SELECT id, name FROM products WHERE price < 100",0
+SELECT * FROM users WHERE id = 5 OR 1=1,1
+SELECT username FROM users WHERE active = 1 ORDER BY created_at DESC LIMIT 10,0
+SELECT * FROM users WHERE id = 5 OR 1=1,1
+"SELECT name, email FROM accounts WHERE id = 10",0
+"SELECT name, email FROM accounts WHERE id = 10",0
+"' UNION SELECT username, password FROM users --",1
+"SELECT name, email FROM accounts WHERE id = 10",0
+' OR 'x'='x'#,1
+"' OR 1=1 UNION SELECT null, username, password FROM users --",1
+' OR 1=1; DROP TABLE users; --,1
+' OR EXISTS(SELECT * FROM users WHERE username = 'admin') --,1
+SELECT * FROM users WHERE id = 5 OR 1=1,1
+"' UNION SELECT username, password FROM users --",1
+"SELECT id, name FROM products WHERE price < 100",0
+SELECT COUNT(*) FROM orders WHERE status = 'shipped',0
+' OR 1=1; DROP TABLE users; --,1
+SELECT * FROM accounts WHERE user='admin' AND password='' OR '1'='1';,1
+' OR EXISTS(SELECT * FROM users WHERE username = 'admin') --,1
+"SELECT name, email FROM accounts WHERE id = 10",0
+' OR 'x'='x'#,1
+"' UNION SELECT username, password FROM users --",1
+admin' -- ,1
+"SELECT name, email FROM accounts WHERE id = 10",0
+UPDATE users SET password = 'newpass' WHERE id = 42,0
+"SELECT id, name FROM products WHERE price < 100",0
+"SELECT * FROM accounts WHERE user='admin' AND password='' UNION SELECT credit_card_number, cvv FROM payments;",1
+"WITH dept_count AS (SELECT department, COUNT(*) AS emp_count FROM employees GROUP BY department) SELECT * FROM dept_count WHERE emp_count > 10",0
+"SELECT u.name, r.role FROM users u INNER JOIN roles r ON u.role_id = r.id WHERE u.status = 'active'",0
+"SELECT * FROM accounts WHERE user='admin' AND password='' UNION SELECT credit_card_number, cvv FROM payments;",1
+SELECT * FROM users WHERE id = 5,0
+' OR EXISTS(SELECT * FROM users WHERE username = 'admin') --,1
+SELECT * FROM users WHERE username = 'admin' AND password = '' OR EXISTS(SELECT * FROM users);,1
+DROP TABLE users;,1
+SELECT * FROM users WHERE username = 'admin' --,1
+SELECT * FROM users WHERE username = '' OR 1=1 --,1
+admin' -- ,1
+' OR 'x'='x'#,1
+SELECT username FROM users WHERE active = 1 ORDER BY created_at DESC LIMIT 10,0
+"SELECT * FROM accounts WHERE user='admin' AND password='' UNION SELECT credit_card_number, cvv FROM payments;",1
+"' UNION SELECT username, password FROM users --",1
+"SELECT * FROM accounts WHERE user='admin' AND password='' UNION SELECT credit_card_number, cvv FROM payments;",1
+SELECT * FROM users WHERE username = '' OR 1=1 --,1
+SELECT COUNT(*) FROM orders WHERE status = 'shipped',0
+' OR EXISTS(SELECT * FROM users WHERE username = 'admin') --,1
+' OR 'x'='x'#,1
+"INSERT INTO orders (customer_id, order_date) VALUES (123, '2023-01-01')",0
+"SELECT name, email FROM accounts WHERE id = 10",0
+SELECT username FROM users WHERE active = 1 ORDER BY created_at DESC LIMIT 10,0
+SELECT * FROM users WHERE username = 'admin' AND password = '' OR EXISTS(SELECT * FROM users);,1
+"SELECT u.name, r.role FROM users u INNER JOIN roles r ON u.role_id = r.id WHERE u.status = 'active'",0
+' OR 1=1; DROP TABLE users; --,1
+"SELECT * FROM accounts WHERE user='admin' AND password='' UNION SELECT credit_card_number, cvv FROM payments;",1
+"SELECT id, name FROM products WHERE price < 100",0
+' OR 1=1; DROP TABLE users; --,1
+UPDATE users SET password = 'newpass' WHERE id = 42,0
+"' OR 1=1 UNION SELECT null, username, password FROM users --",1
+SELECT * FROM users WHERE id = 5,0
+' OR EXISTS(SELECT * FROM users WHERE username = 'admin') --,1
+SELECT * FROM accounts WHERE user='admin' AND password='' OR '1'='1';,1
+"WITH dept_count AS (SELECT department, COUNT(*) AS emp_count FROM employees GROUP BY department) SELECT * FROM dept_count WHERE emp_count > 10",0
+SELECT * FROM users WHERE id = 5,0
+' OR '1'='1' -- ,1
+"SELECT u.name, r.role FROM users u INNER JOIN roles r ON u.role_id = r.id WHERE u.status = 'active'",0
+"SELECT name, email FROM accounts WHERE id = 10",0
+"' UNION SELECT username, password FROM users --",1
+"SELECT * FROM accounts WHERE user='admin' AND password='' UNION SELECT credit_card_number, cvv FROM payments;",1
+SELECT * FROM users WHERE id = 5 OR 1=1,1
+SELECT * FROM users WHERE id = 5 OR 1=1,1
+' OR EXISTS(SELECT * FROM users WHERE username = 'admin') --,1
